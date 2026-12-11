@@ -62,9 +62,6 @@ Start with one workflow — share your most repetitive process for a clear autom
 Ready to automate your next workflow? Let's automate your workflow.  
 Email: **mdmonirmustaqim@gmail.com**
 ```[cite: 10, 11, 12, 13, 14, 15, 16, 17]
-
----
-
 ### ৩. About সেকশন আপডেট ও Preview যাচাই করুন
 * **Preview** ট্যাবে ক্লিক করে ৫টি ছবি ও পুরো টেক্সট ঠিকভাবে দেখা যাচ্ছে কি না চেক করে **Commit changes...** সেভ করুন।
 * রিপোজিটরির ডান পাশের **About** সেকশনে Description হিসেবে দিতে পারেন:  
