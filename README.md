@@ -1,6 +1,6 @@
 # make-ai-automation-portfolio.
 make-com, ai-automation, google-gemini, workflow-automation, no-code
-# Md Monir Mustakim — AI Automation & Make.com Solutions Engineer
+# Md Monir  — AI Automation & Make.com Solutions Engineer
 
 I turn repetitive team tasks into reliable workflows with **Make.com** and **AI** — less manual effort, faster output, and cleaner operations.
 
